@@ -1,0 +1,15 @@
+{
+  "name": "mcp-http-bridge",
+  "version": "1.0.0",
+  "description": "HTTP to stdio bridge for MCP servers",
+  "main": "mcp-http-bridge.js",
+  "bin": {
+    "mcp-http-bridge": "./mcp-http-bridge.js"
+  },
+  "scripts": {
+    "start": "node mcp-http-bridge.js 9999 npx chrome-devtools-mcp@latest"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
